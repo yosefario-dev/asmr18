@@ -1,7 +1,7 @@
 requests>=2.34.2
 beautifulsoup4>=4.15.0
 lxml>=6.1.1
-click>=8.4.2
+click>=8.5.0
 tqdm>=4.68.4
 colorama>=0.4.6
 pyyaml>=6.0.3
